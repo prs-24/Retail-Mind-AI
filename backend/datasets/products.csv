@@ -1,0 +1,51 @@
+name,category,price,stock
+iPhone 16,Electronics,79999,50
+iPhone 16 Plus,Electronics,89999,40
+Samsung Galaxy S25,Electronics,74999,45
+Samsung Galaxy S25 Ultra,Electronics,124999,20
+Google Pixel 10,Electronics,69999,30
+OnePlus 14,Electronics,54999,60
+Nothing Phone 3,Electronics,42999,70
+Xiaomi 16 Pro,Electronics,39999,80
+Realme GT 8,Electronics,34999,90
+Motorola Edge 70,Electronics,29999,65
+MacBook Air M4,Electronics,119999,25
+MacBook Pro M4,Electronics,189999,15
+Dell XPS 15,Electronics,149999,18
+HP Spectre x360,Electronics,134999,22
+Lenovo Legion 7,Electronics,159999,20
+Sony WH-1000XM6,Electronics,29999,75
+Boat Rockerz 550,Electronics,1999,200
+JBL Flip 7,Electronics,9999,110
+Apple Watch Series 11,Electronics,45999,55
+Samsung Galaxy Watch 8,Electronics,34999,60
+Nike Air Max,Fashion,8999,120
+Adidas Ultraboost,Fashion,10999,90
+Puma RS-X,Fashion,6999,110
+Levi's 511 Jeans,Fashion,2499,180
+Allen Solly Shirt,Fashion,1899,160
+Van Heusen Blazer,Fashion,6999,45
+Roadster Hoodie,Fashion,1599,140
+US Polo T-Shirt,Fashion,1299,170
+Bata Formal Shoes,Fashion,2999,100
+Woodland Boots,Fashion,4999,80
+Amul Milk,Grocery,68,600
+Tata Salt,Grocery,30,800
+Aashirvaad Atta,Grocery,420,350
+Maggi Noodles,Grocery,15,1500
+Fortune Sunflower Oil,Grocery,189,450
+Tata Tea Gold,Grocery,650,240
+Nescafe Classic,Grocery,375,180
+Britannia Good Day,Grocery,40,700
+Parle G,Grocery,10,2000
+Dabur Honey,Grocery,299,220
+Philips Air Fryer,Home,8999,70
+Prestige Pressure Cooker,Home,2499,140
+Milton Water Bottle,Home,599,260
+Cello Dinner Set,Home,1999,120
+Sleepwell Mattress,Home,15999,40
+Yonex Badminton Racket,Sports,3499,90
+Cosco Football,Sports,999,150
+SG Cricket Bat,Sports,4999,60
+Nivia Basketball,Sports,1299,100
+Treadmill X100,Fitness,45999,20
